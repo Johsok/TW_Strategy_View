@@ -1,24 +1,2728 @@
 {
   "meta": {
-    "date": "2026-12-20",
-    "time": "18:29:55",
+    "date": "2026-12-21",
+    "time": "20:27:29",
     "timezone": "Asia/Taipei",
     "universe": "tickers.json 台股",
     "scanned": 325,
-    "success": 322,
-    "failed_count": 3,
+    "success": 321,
+    "failed_count": 4,
     "failed": [
+      "3035",
       "5371",
       "2456",
       "2867"
     ],
-    "today_pick_count": 121,
-    "pick_count": 1010,
+    "today_pick_count": 89,
+    "pick_count": 1000,
     "retention_days": 10,
-    "pruned_count": 63,
+    "pruned_count": 99,
     "note": "日期與時間為台灣時區；signal_date 為最新日K的台股交易日。僅保留近 10 日（含當日）選股，超過 10 日前的紀錄會刪除。掃描宇宙為 tickers.json 的 stock 族群（去重）。"
   },
   "picks": [
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2316",
+      "name": "楠梓電",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 133.0,
+      "metrics": {
+        "yesterday_change_pct": -4.72,
+        "today_change_pct": 9.92,
+        "yesterday_open": 131.0,
+        "yesterday_close": 121.0,
+        "yesterday_high": 132.0,
+        "today_open": 125.0,
+        "today_close": 133.0,
+        "today_high": 133.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2360",
+      "name": "致茂",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 1040.0,
+      "metrics": {
+        "yesterday_change_pct": -3.24,
+        "today_change_pct": 5.37,
+        "yesterday_open": 1070.0,
+        "yesterday_close": 987.0,
+        "yesterday_high": 1090.0,
+        "today_open": 1010.0,
+        "today_close": 1040.0,
+        "today_high": 1045.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2408",
+      "name": "南亞科",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 299.5,
+      "metrics": {
+        "yesterday_change_pct": -8.98,
+        "today_change_pct": 3.63,
+        "yesterday_open": 318.0,
+        "yesterday_close": 289.0,
+        "yesterday_high": 320.0,
+        "today_open": 290.0,
+        "today_close": 299.5,
+        "today_high": 304.5
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2455",
+      "name": "全新",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 301.0,
+      "metrics": {
+        "yesterday_change_pct": -7.23,
+        "today_change_pct": 4.33,
+        "yesterday_open": 320.0,
+        "yesterday_close": 288.5,
+        "yesterday_high": 327.0,
+        "today_open": 297.0,
+        "today_close": 301.0,
+        "today_high": 307.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2485",
+      "name": "兆赫",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 34.0,
+      "metrics": {
+        "yesterday_change_pct": -6.92,
+        "today_change_pct": 9.85,
+        "yesterday_open": 35.0,
+        "yesterday_close": 30.95,
+        "yesterday_high": 35.1,
+        "today_open": 31.75,
+        "today_close": 34.0,
+        "today_high": 34.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2891",
+      "name": "中信金",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 55.3,
+      "metrics": {
+        "yesterday_change_pct": -3.3,
+        "today_change_pct": 4.73,
+        "yesterday_open": 55.7,
+        "yesterday_close": 52.8,
+        "yesterday_high": 55.9,
+        "today_open": 54.5,
+        "today_close": 55.3,
+        "today_high": 57.4
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3081",
+      "name": "聯亞",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 1580.0,
+      "metrics": {
+        "yesterday_change_pct": -4.17,
+        "today_change_pct": 5.69,
+        "yesterday_open": 1640.0,
+        "yesterday_close": 1495.0,
+        "yesterday_high": 1655.0,
+        "today_open": 1505.0,
+        "today_close": 1580.0,
+        "today_high": 1600.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3189",
+      "name": "景碩",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 431.0,
+      "metrics": {
+        "yesterday_change_pct": -7.95,
+        "today_change_pct": 4.87,
+        "yesterday_open": 457.0,
+        "yesterday_close": 411.0,
+        "yesterday_high": 466.5,
+        "today_open": 420.0,
+        "today_close": 431.0,
+        "today_high": 434.5
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3264",
+      "name": "欣銓",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 152.5,
+      "metrics": {
+        "yesterday_change_pct": -3.91,
+        "today_change_pct": 3.39,
+        "yesterday_open": 156.5,
+        "yesterday_close": 147.5,
+        "yesterday_high": 158.0,
+        "today_open": 150.0,
+        "today_close": 152.5,
+        "today_high": 153.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6770",
+      "name": "力積電",
+      "strategy": "S1",
+      "side": "buy",
+      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
+      "signal_date": "2026-12-21",
+      "close": 49.15,
+      "metrics": {
+        "yesterday_change_pct": -3.27,
+        "today_change_pct": 3.69,
+        "yesterday_open": 50.6,
+        "yesterday_close": 47.4,
+        "yesterday_high": 50.8,
+        "today_open": 47.4,
+        "today_close": 49.15,
+        "today_high": 49.2
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4916",
+      "name": "事欣科",
+      "strategy": "S1",
+      "side": "short",
+      "strategy_desc": "S1(賣空：綠K+紅K反轉)：昨日綠K上漲超過3%，今日紅K下跌超過3%，且今低>=昨低*0.95",
+      "signal_date": "2026-12-21",
+      "close": 111.0,
+      "metrics": {
+        "yesterday_change_pct": 3.12,
+        "today_change_pct": -3.9,
+        "yesterday_open": 115.0,
+        "yesterday_close": 115.5,
+        "yesterday_low": 110.0,
+        "today_open": 118.5,
+        "today_close": 111.0,
+        "today_low": 111.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "8374",
+      "name": "羅昇",
+      "strategy": "S1",
+      "side": "short",
+      "strategy_desc": "S1(賣空：綠K+紅K反轉)：昨日綠K上漲超過3%，今日紅K下跌超過3%，且今低>=昨低*0.95",
+      "signal_date": "2026-12-21",
+      "close": 71.0,
+      "metrics": {
+        "yesterday_change_pct": 9.91,
+        "today_change_pct": -4.44,
+        "yesterday_open": 69.2,
+        "yesterday_close": 74.3,
+        "yesterday_low": 69.2,
+        "today_open": 73.0,
+        "today_close": 71.0,
+        "today_low": 70.3
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "1319",
+      "name": "東陽",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 75.1,
+      "metrics": {
+        "yesterday_change_pct": 1.52,
+        "today_change_pct": 2.32,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 55.88,
+            "range_pct": 5.08
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 52.17,
+            "range_pct": 3.22
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2313",
+      "name": "華通",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 180.0,
+      "metrics": {
+        "yesterday_change_pct": 0.54,
+        "today_change_pct": -3.74,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 62.5,
+            "range_pct": 18.6
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 55.56,
+            "range_pct": 7.52
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2327",
+      "name": "國巨",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 355.0,
+      "metrics": {
+        "yesterday_change_pct": -1.28,
+        "today_change_pct": 2.45,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 55.88,
+            "range_pct": 5.36
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 53.95,
+            "range_pct": 12.62
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2355",
+      "name": "敬鵬",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 59.5,
+      "metrics": {
+        "yesterday_change_pct": -4.73,
+        "today_change_pct": -1.49,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 68.18,
+            "range_pct": 8.09
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 53.95,
+            "range_pct": 14.56
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2357",
+      "name": "華碩",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 792.0,
+      "metrics": {
+        "yesterday_change_pct": 1.19,
+        "today_change_pct": 3.12,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-11",
+            "ratio": 88.57,
+            "range_pct": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 56.67,
+            "range_pct": 4.14
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2367",
+      "name": "燿華",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 36.05,
+      "metrics": {
+        "yesterday_change_pct": -3.23,
+        "today_change_pct": 0.28,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 68.42,
+            "range_pct": 4.95
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 53.06,
+            "range_pct": 7.5
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 59.78,
+            "range_pct": 14.79
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2368",
+      "name": "金像電",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 664.0,
+      "metrics": {
+        "yesterday_change_pct": -5.29,
+        "today_change_pct": -2.35,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-14",
+            "ratio": 67.86,
+            "range_pct": 9.4
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 52.27,
+            "range_pct": 7.33
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2449",
+      "name": "京元電子",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 176.0,
+      "metrics": {
+        "yesterday_change_pct": -0.58,
+        "today_change_pct": 2.92,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 51.16,
+            "range_pct": 15.69
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 70.59,
+            "range_pct": 5.03
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2492",
+      "name": "華新科",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 232.0,
+      "metrics": {
+        "yesterday_change_pct": -6.24,
+        "today_change_pct": 2.88,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 57.89,
+            "range_pct": 4.11
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 59.26,
+            "range_pct": 6.11
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2606",
+      "name": "裕民",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 67.9,
+      "metrics": {
+        "yesterday_change_pct": -0.46,
+        "today_change_pct": 3.82,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-11",
+            "ratio": 76.92,
+            "range_pct": 4.0
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 55.56,
+            "range_pct": 4.35
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2630",
+      "name": "亞航",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 31.8,
+      "metrics": {
+        "yesterday_change_pct": 4.05,
+        "today_change_pct": -1.09,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 58.82,
+            "range_pct": 6.07
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 52.0,
+            "range_pct": 4.39
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2887",
+      "name": "台新新光金",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 31.7,
+      "metrics": {
+        "yesterday_change_pct": 2.17,
+        "today_change_pct": 3.76,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 61.9,
+            "range_pct": 3.35
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 68.18,
+            "range_pct": 3.74
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 65.12,
+            "range_pct": 7.88
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2891",
+      "name": "中信金",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 55.3,
+      "metrics": {
+        "yesterday_change_pct": -3.3,
+        "today_change_pct": 4.73,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-14",
+            "ratio": 55.56,
+            "range_pct": 3.21
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 62.0,
+            "range_pct": 9.88
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 58.62,
+            "range_pct": 5.61
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3006",
+      "name": "晶豪科",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 192.5,
+      "metrics": {
+        "yesterday_change_pct": -3.36,
+        "today_change_pct": 2.94,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 58.82,
+            "range_pct": 5.21
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 52.38,
+            "range_pct": 5.59
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3016",
+      "name": "嘉晶",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 82.9,
+      "metrics": {
+        "yesterday_change_pct": -2.43,
+        "today_change_pct": 8.65,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 54.55,
+            "range_pct": 3.84
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 61.96,
+            "range_pct": 14.26
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3231",
+      "name": "緯創",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 152.5,
+      "metrics": {
+        "yesterday_change_pct": 3.12,
+        "today_change_pct": 2.69,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 53.57,
+            "range_pct": 10.73
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 66.67,
+            "range_pct": 4.29
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3260",
+      "name": "威剛",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 329.5,
+      "metrics": {
+        "yesterday_change_pct": 1.6,
+        "today_change_pct": 3.62,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 63.16,
+            "range_pct": 3.52
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 82.35,
+            "range_pct": 5.65
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3324",
+      "name": "雙鴻",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 914.0,
+      "metrics": {
+        "yesterday_change_pct": 2.67,
+        "today_change_pct": 3.16,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 57.45,
+            "range_pct": 5.7
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 53.57,
+            "range_pct": 6.39
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 52.21,
+            "range_pct": 16.4
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3491",
+      "name": "昇達科",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 1600.0,
+      "metrics": {
+        "yesterday_change_pct": 5.47,
+        "today_change_pct": -2.44,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 51.11,
+            "range_pct": 17.44
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 75.0,
+            "range_pct": 7.89
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3706",
+      "name": "神達",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 69.7,
+      "metrics": {
+        "yesterday_change_pct": 2.03,
+        "today_change_pct": 6.74,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 62.86,
+            "range_pct": 6.11
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 50.0,
+            "range_pct": 4.06
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6182",
+      "name": "合晶",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 62.7,
+      "metrics": {
+        "yesterday_change_pct": -0.66,
+        "today_change_pct": 3.81,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 55.56,
+            "range_pct": 15.44
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 51.43,
+            "range_pct": 5.86
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6415",
+      "name": "矽力-KY",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 344.5,
+      "metrics": {
+        "yesterday_change_pct": -2.65,
+        "today_change_pct": 4.24,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 59.38,
+            "range_pct": 5.32
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 71.88,
+            "range_pct": 5.26
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "8039",
+      "name": "台虹",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 135.0,
+      "metrics": {
+        "yesterday_change_pct": -4.64,
+        "today_change_pct": 1.12,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 54.55,
+            "range_pct": 9.36
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 54.55,
+            "range_pct": 4.17
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "8996",
+      "name": "高力",
+      "strategy": "S2",
+      "side": "buy",
+      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 1395.0,
+      "metrics": {
+        "yesterday_change_pct": 9.24,
+        "today_change_pct": 2.57,
+        "lookback_days": 10,
+        "hit_count": 4,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 57.69,
+            "range_pct": 11.87
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 85.0,
+            "range_pct": 8.33
+          },
+          {
+            "date": "2026-12-16",
+            "ratio": 52.38,
+            "range_pct": 21.21
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 76.47,
+            "range_pct": 6.64
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "1536",
+      "name": "和大",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 40.3,
+      "metrics": {
+        "yesterday_change_pct": 3.71,
+        "today_change_pct": 2.94,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 72.97,
+            "range_pct": 5.67
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 53.06,
+            "range_pct": 6.45
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 61.82,
+            "range_pct": 6.88
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "1597",
+      "name": "直得",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 125.0,
+      "metrics": {
+        "yesterday_change_pct": 9.91,
+        "today_change_pct": -1.96,
+        "lookback_days": 10,
+        "hit_count": 4,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 66.67,
+            "range_pct": 5.45
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 75.0,
+            "range_pct": 5.22
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 66.33,
+            "range_pct": 9.88
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 57.14,
+            "range_pct": 8.71
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2049",
+      "name": "上銀",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 382.5,
+      "metrics": {
+        "yesterday_change_pct": 8.58,
+        "today_change_pct": 9.91,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 80.49,
+            "range_pct": 6.51
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 61.76,
+            "range_pct": 6.0
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2327",
+      "name": "國巨",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 355.0,
+      "metrics": {
+        "yesterday_change_pct": -1.28,
+        "today_change_pct": 2.45,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 66.67,
+            "range_pct": 6.42
+          },
+          {
+            "date": "2026-12-09",
+            "ratio": 70.59,
+            "range_pct": 4.84
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2355",
+      "name": "敬鵬",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 59.5,
+      "metrics": {
+        "yesterday_change_pct": -4.73,
+        "today_change_pct": -1.49,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 63.08,
+            "range_pct": 9.97
+          },
+          {
+            "date": "2026-12-09",
+            "ratio": 56.86,
+            "range_pct": 7.99
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2357",
+      "name": "華碩",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 792.0,
+      "metrics": {
+        "yesterday_change_pct": 1.19,
+        "today_change_pct": 3.12,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-18",
+            "ratio": 85.0,
+            "range_pct": 5.23
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 79.17,
+            "range_pct": 3.05
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2359",
+      "name": "所羅門",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 120.0,
+      "metrics": {
+        "yesterday_change_pct": 9.95,
+        "today_change_pct": 3.45,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-11",
+            "ratio": 55.56,
+            "range_pct": 11.11
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 70.19,
+            "range_pct": 10.88
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2367",
+      "name": "燿華",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 36.05,
+      "metrics": {
+        "yesterday_change_pct": -3.23,
+        "today_change_pct": 0.28,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 56.41,
+            "range_pct": 4.91
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 63.64,
+            "range_pct": 4.58
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2379",
+      "name": "瑞昱",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 773.0,
+      "metrics": {
+        "yesterday_change_pct": 3.38,
+        "today_change_pct": 9.96,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 66.67,
+            "range_pct": 3.81
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 62.69,
+            "range_pct": 9.88
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2383",
+      "name": "台光電",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 3725.0,
+      "metrics": {
+        "yesterday_change_pct": -5.74,
+        "today_change_pct": -1.46,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 51.56,
+            "range_pct": 8.37
+          },
+          {
+            "date": "2026-12-09",
+            "ratio": 59.52,
+            "range_pct": 5.48
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2395",
+      "name": "研華",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 853.0,
+      "metrics": {
+        "yesterday_change_pct": 9.92,
+        "today_change_pct": 9.92,
+        "lookback_days": 10,
+        "hit_count": 6,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 60.87,
+            "range_pct": 7.02
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 61.54,
+            "range_pct": 5.92
+          },
+          {
+            "date": "2026-12-11",
+            "ratio": 66.67,
+            "range_pct": 4.17
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 61.82,
+            "range_pct": 8.4
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 67.86,
+            "range_pct": 4.27
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 65.62,
+            "range_pct": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2464",
+      "name": "盟立",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 195.5,
+      "metrics": {
+        "yesterday_change_pct": 9.97,
+        "today_change_pct": -1.51,
+        "lookback_days": 10,
+        "hit_count": 4,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 55.56,
+            "range_pct": 8.16
+          },
+          {
+            "date": "2026-12-11",
+            "ratio": 56.25,
+            "range_pct": 4.8
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 61.11,
+            "range_pct": 12.12
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 52.63,
+            "range_pct": 9.95
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2492",
+      "name": "華新科",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 232.0,
+      "metrics": {
+        "yesterday_change_pct": -6.24,
+        "today_change_pct": 2.88,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 60.0,
+            "range_pct": 7.81
+          },
+          {
+            "date": "2026-12-09",
+            "ratio": 65.62,
+            "range_pct": 7.17
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2495",
+      "name": "凱美",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 31.2,
+      "metrics": {
+        "yesterday_change_pct": -2.13,
+        "today_change_pct": 4.7,
+        "lookback_days": 10,
+        "hit_count": 5,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 86.21,
+            "range_pct": 5.15
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 88.89,
+            "range_pct": 3.14
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 82.61,
+            "range_pct": 4.13
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 54.55,
+            "range_pct": 4.07
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 60.47,
+            "range_pct": 7.08
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2618",
+      "name": "長榮航",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 47.65,
+      "metrics": {
+        "yesterday_change_pct": -1.21,
+        "today_change_pct": 5.77,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 69.44,
+            "range_pct": 4.15
+          },
+          {
+            "date": "2026-12-11",
+            "ratio": 64.86,
+            "range_pct": 4.36
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 70.45,
+            "range_pct": 4.98
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2630",
+      "name": "亞航",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 31.8,
+      "metrics": {
+        "yesterday_change_pct": 4.05,
+        "today_change_pct": -1.09,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 72.22,
+            "range_pct": 3.11
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 68.0,
+            "range_pct": 4.1
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2634",
+      "name": "漢翔",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 54.7,
+      "metrics": {
+        "yesterday_change_pct": 1.35,
+        "today_change_pct": 3.8,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 70.73,
+            "range_pct": 8.02
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 63.16,
+            "range_pct": 3.7
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 68.75,
+            "range_pct": 3.07
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2851",
+      "name": "中再保",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 42.3,
+      "metrics": {
+        "yesterday_change_pct": -1.4,
+        "today_change_pct": 0.36,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-16",
+            "ratio": 61.02,
+            "range_pct": 6.88
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 79.07,
+            "range_pct": 5.14
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "2891",
+      "name": "中信金",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 55.3,
+      "metrics": {
+        "yesterday_change_pct": -3.3,
+        "today_change_pct": 4.73,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 57.89,
+            "range_pct": 3.44
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 55.26,
+            "range_pct": 7.09
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3026",
+      "name": "禾伸堂",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 343.5,
+      "metrics": {
+        "yesterday_change_pct": -5.29,
+        "today_change_pct": -1.58,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 55.0,
+            "range_pct": 7.84
+          },
+          {
+            "date": "2026-12-09",
+            "ratio": 50.72,
+            "range_pct": 9.22
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3037",
+      "name": "欣興",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 651.0,
+      "metrics": {
+        "yesterday_change_pct": -3.51,
+        "today_change_pct": 2.84,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 53.57,
+            "range_pct": 8.59
+          },
+          {
+            "date": "2026-12-11",
+            "ratio": 85.0,
+            "range_pct": 3.31
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 62.86,
+            "range_pct": 5.85
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3234",
+      "name": "光環",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 128.0,
+      "metrics": {
+        "yesterday_change_pct": -0.4,
+        "today_change_pct": 2.4,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 65.0,
+            "range_pct": 8.0
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 61.11,
+            "range_pct": 7.2
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3264",
+      "name": "欣銓",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 152.5,
+      "metrics": {
+        "yesterday_change_pct": -3.91,
+        "today_change_pct": 3.39,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 52.94,
+            "range_pct": 5.63
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 86.67,
+            "range_pct": 4.67
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3363",
+      "name": "上詮",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 243.0,
+      "metrics": {
+        "yesterday_change_pct": -1.26,
+        "today_change_pct": 2.97,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 58.33,
+            "range_pct": 6.74
+          },
+          {
+            "date": "2026-12-11",
+            "ratio": 72.22,
+            "range_pct": 3.7
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3406",
+      "name": "玉晶光",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 682.0,
+      "metrics": {
+        "yesterday_change_pct": -1.46,
+        "today_change_pct": 0.89,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 55.56,
+            "range_pct": 6.76
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 69.44,
+            "range_pct": 5.89
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3443",
+      "name": "創意",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 6800.0,
+      "metrics": {
+        "yesterday_change_pct": -1.96,
+        "today_change_pct": 0.59,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 55.24,
+            "range_pct": 8.53
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 58.72,
+            "range_pct": 9.43
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 76.09,
+            "range_pct": 6.78
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 4695.0,
+      "metrics": {
+        "yesterday_change_pct": 2.34,
+        "today_change_pct": 2.4,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 65.96,
+            "range_pct": 5.88
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 54.55,
+            "range_pct": 6.11
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 60.0,
+            "range_pct": 3.78
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "3673",
+      "name": "TPK-KY",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 54.8,
+      "metrics": {
+        "yesterday_change_pct": -2.3,
+        "today_change_pct": 7.45,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 60.61,
+            "range_pct": 3.34
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 58.93,
+            "range_pct": 5.92
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4526",
+      "name": "東台",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 36.65,
+      "metrics": {
+        "yesterday_change_pct": 10.0,
+        "today_change_pct": -8.72,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 76.27,
+            "range_pct": 7.93
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 82.61,
+            "range_pct": 6.95
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4540",
+      "name": "全球傳動",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 66.7,
+      "metrics": {
+        "yesterday_change_pct": 9.93,
+        "today_change_pct": 5.71,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 90.63,
+            "range_pct": 6.05
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 65.17,
+            "range_pct": 9.07
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4571",
+      "name": "鈞興-KY",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 200.5,
+      "metrics": {
+        "yesterday_change_pct": 9.84,
+        "today_change_pct": -0.25,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-14",
+            "ratio": 80.0,
+            "range_pct": 4.46
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 73.68,
+            "range_pct": 5.76
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4585",
+      "name": "達明",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 250.0,
+      "metrics": {
+        "yesterday_change_pct": 9.87,
+        "today_change_pct": -2.34,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-15",
+            "ratio": 78.57,
+            "range_pct": 10.24
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 68.63,
+            "range_pct": 10.26
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4906",
+      "name": "正文",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 36.1,
+      "metrics": {
+        "yesterday_change_pct": -1.35,
+        "today_change_pct": 9.89,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 66.67,
+            "range_pct": 4.62
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 61.29,
+            "range_pct": 5.22
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4919",
+      "name": "新唐",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 112.5,
+      "metrics": {
+        "yesterday_change_pct": -1.44,
+        "today_change_pct": 9.76,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 63.22,
+            "range_pct": 8.72
+          },
+          {
+            "date": "2026-12-11",
+            "ratio": 60.0,
+            "range_pct": 4.33
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 65.79,
+            "range_pct": 8.14
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4961",
+      "name": "天鈺",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 198.0,
+      "metrics": {
+        "yesterday_change_pct": 2.25,
+        "today_change_pct": 8.79,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 56.25,
+            "range_pct": 4.44
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 71.43,
+            "range_pct": 3.91
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 72.73,
+            "range_pct": 3.05
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6166",
+      "name": "凌華",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 139.5,
+      "metrics": {
+        "yesterday_change_pct": 9.96,
+        "today_change_pct": 9.84,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 74.07,
+            "range_pct": 5.42
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 71.43,
+            "range_pct": 7.14
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6173",
+      "name": "信昌電",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 148.5,
+      "metrics": {
+        "yesterday_change_pct": -3.5,
+        "today_change_pct": -1.98,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 61.54,
+            "range_pct": 8.41
+          },
+          {
+            "date": "2026-12-09",
+            "ratio": 68.18,
+            "range_pct": 7.05
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 64.71,
+            "range_pct": 6.25
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6182",
+      "name": "合晶",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 62.7,
+      "metrics": {
+        "yesterday_change_pct": -0.66,
+        "today_change_pct": 3.81,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 53.57,
+            "range_pct": 4.55
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 50.0,
+            "range_pct": 3.72
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6215",
+      "name": "和椿",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 88.7,
+      "metrics": {
+        "yesterday_change_pct": 9.98,
+        "today_change_pct": -1.88,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 85.71,
+            "range_pct": 3.99
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 62.96,
+            "range_pct": 8.12
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 78.85,
+            "range_pct": 5.91
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6271",
+      "name": "同欣電",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 204.5,
+      "metrics": {
+        "yesterday_change_pct": -1.7,
+        "today_change_pct": 0.99,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 61.11,
+            "range_pct": 4.5
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 56.52,
+            "range_pct": 5.44
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6274",
+      "name": "台燿",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 589.0,
+      "metrics": {
+        "yesterday_change_pct": -8.13,
+        "today_change_pct": 2.26,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-08",
+            "ratio": 60.0,
+            "range_pct": 6.67
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 54.69,
+            "range_pct": 9.82
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6282",
+      "name": "康舒",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 33.6,
+      "metrics": {
+        "yesterday_change_pct": -1.05,
+        "today_change_pct": 1.66,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-11",
+            "ratio": 51.85,
+            "range_pct": 4.22
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 68.42,
+            "range_pct": 6.05
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6415",
+      "name": "矽力-KY",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 344.5,
+      "metrics": {
+        "yesterday_change_pct": -2.65,
+        "today_change_pct": 4.24,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 65.12,
+            "range_pct": 7.08
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 73.91,
+            "range_pct": 3.84
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 68.09,
+            "range_pct": 6.97
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6488",
+      "name": "環球晶",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 569.0,
+      "metrics": {
+        "yesterday_change_pct": -0.75,
+        "today_change_pct": 7.56,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 51.72,
+            "range_pct": 5.62
+          },
+          {
+            "date": "2026-12-10",
+            "ratio": 52.63,
+            "range_pct": 3.5
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 60.0,
+            "range_pct": 5.76
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6533",
+      "name": "晶心科",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 249.5,
+      "metrics": {
+        "yesterday_change_pct": 4.26,
+        "today_change_pct": 2.04,
+        "lookback_days": 10,
+        "hit_count": 4,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 61.11,
+            "range_pct": 8.16
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 57.14,
+            "range_pct": 6.91
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 63.64,
+            "range_pct": 6.92
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 62.5,
+            "range_pct": 6.57
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6669",
+      "name": "緯穎",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 1675.0,
+      "metrics": {
+        "yesterday_change_pct": 2.24,
+        "today_change_pct": 4.69,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-11",
+            "ratio": 55.56,
+            "range_pct": 3.25
+          },
+          {
+            "date": "2026-12-17",
+            "ratio": 57.14,
+            "range_pct": 6.91
+          },
+          {
+            "date": "2026-12-18",
+            "ratio": 73.68,
+            "range_pct": 6.03
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6672",
+      "name": "騰輝",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 350.0,
+      "metrics": {
+        "yesterday_change_pct": -4.77,
+        "today_change_pct": -2.51,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-09",
+            "ratio": 54.29,
+            "range_pct": 9.28
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 65.45,
+            "range_pct": 9.09
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "7750",
+      "name": "新代",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 1630.0,
+      "metrics": {
+        "yesterday_change_pct": 7.59,
+        "today_change_pct": 0.0,
+        "lookback_days": 10,
+        "hit_count": 3,
+        "hits": [
+          {
+            "date": "2026-12-11",
+            "ratio": 60.0,
+            "range_pct": 6.17
+          },
+          {
+            "date": "2026-12-15",
+            "ratio": 71.43,
+            "range_pct": 8.05
+          },
+          {
+            "date": "2026-12-21",
+            "ratio": 66.67,
+            "range_pct": 10.48
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "8069",
+      "name": "元太",
+      "strategy": "S2",
+      "side": "short",
+      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
+      "signal_date": "2026-12-21",
+      "close": 146.0,
+      "metrics": {
+        "yesterday_change_pct": 2.23,
+        "today_change_pct": 6.18,
+        "lookback_days": 10,
+        "hit_count": 2,
+        "hits": [
+          {
+            "date": "2026-12-10",
+            "ratio": 57.14,
+            "range_pct": 5.2
+          },
+          {
+            "date": "2026-12-14",
+            "ratio": 61.54,
+            "range_pct": 4.89
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "4526",
+      "name": "東台",
+      "strategy": "S3",
+      "side": "short",
+      "strategy_desc": "S3(賣空：爆量+向下反轉)：近3日最高點為近5日最高點，今日量大於前5日均量2倍，且下跌超過3%",
+      "signal_date": "2026-12-21",
+      "close": 36.65,
+      "metrics": {
+        "yesterday_change_pct": 10.0,
+        "today_change_pct": -8.72,
+        "volume": 22361002,
+        "prev5_avg_volume": 5939811,
+        "volume_ratio": 3.76,
+        "high3": 40.15,
+        "high5": 40.15
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6108",
+      "name": "競國",
+      "strategy": "S3",
+      "side": "short",
+      "strategy_desc": "S3(賣空：爆量+向下反轉)：近3日最高點為近5日最高點，今日量大於前5日均量2倍，且下跌超過3%",
+      "signal_date": "2026-12-21",
+      "close": 43.5,
+      "metrics": {
+        "yesterday_change_pct": 0.1,
+        "today_change_pct": -9.47,
+        "volume": 8093103,
+        "prev5_avg_volume": 138129,
+        "volume_ratio": 58.59,
+        "high3": 52.8,
+        "high5": 52.8
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "6223",
+      "name": "旺矽",
+      "strategy": "S3",
+      "side": "short",
+      "strategy_desc": "S3(賣空：爆量+向下反轉)：近3日最高點為近5日最高點，今日量大於前5日均量2倍，且下跌超過3%",
+      "signal_date": "2026-12-21",
+      "close": 3465.0,
+      "metrics": {
+        "yesterday_change_pct": -9.98,
+        "today_change_pct": -7.48,
+        "volume": 2289109,
+        "prev5_avg_volume": 1117483,
+        "volume_ratio": 2.05,
+        "high3": 4260.0,
+        "high5": 4260.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "20:27:29",
+      "timezone": "Asia/Taipei",
+      "symbol": "8374",
+      "name": "羅昇",
+      "strategy": "S3",
+      "side": "short",
+      "strategy_desc": "S3(賣空：爆量+向下反轉)：近3日最高點為近5日最高點，今日量大於前5日均量2倍，且下跌超過3%",
+      "signal_date": "2026-12-21",
+      "close": 71.0,
+      "metrics": {
+        "yesterday_change_pct": 9.91,
+        "today_change_pct": -4.44,
+        "volume": 3913809,
+        "prev5_avg_volume": 1279402,
+        "volume_ratio": 3.06,
+        "high3": 74.9,
+        "high5": 74.9
+      }
+    },
     {
       "date": "2026-12-20",
       "time": "18:29:55",
@@ -26620,2875 +29324,6 @@
         "volume_ratio": 4.08,
         "high3": 108.0,
         "high5": 108.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2340",
-      "name": "台亞",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 31.3,
-      "metrics": {
-        "yesterday_change_pct": -7.63,
-        "today_change_pct": 3.47,
-        "yesterday_open": 31.5,
-        "yesterday_close": 30.25,
-        "yesterday_high": 31.6,
-        "today_open": 29.9,
-        "today_close": 31.3,
-        "today_high": 31.75
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2345",
-      "name": "智邦",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 1510.0,
-      "metrics": {
-        "yesterday_change_pct": -7.03,
-        "today_change_pct": 3.78,
-        "yesterday_open": 1530.0,
-        "yesterday_close": 1455.0,
-        "yesterday_high": 1545.0,
-        "today_open": 1450.0,
-        "today_close": 1510.0,
-        "today_high": 1525.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2356",
-      "name": "英業達",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 41.1,
-      "metrics": {
-        "yesterday_change_pct": -5.73,
-        "today_change_pct": 4.18,
-        "yesterday_open": 40.55,
-        "yesterday_close": 39.45,
-        "yesterday_high": 40.6,
-        "today_open": 39.45,
-        "today_close": 41.1,
-        "today_high": 41.65
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2376",
-      "name": "技嘉",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 248.0,
-      "metrics": {
-        "yesterday_change_pct": -7.16,
-        "today_change_pct": 3.33,
-        "yesterday_open": 247.0,
-        "yesterday_close": 240.0,
-        "yesterday_high": 247.5,
-        "today_open": 240.0,
-        "today_close": 248.0,
-        "today_high": 249.5
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2455",
-      "name": "全新",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 332.5,
-      "metrics": {
-        "yesterday_change_pct": -9.91,
-        "today_change_pct": 6.06,
-        "yesterday_open": 335.0,
-        "yesterday_close": 313.5,
-        "yesterday_high": 339.5,
-        "today_open": 298.5,
-        "today_close": 332.5,
-        "today_high": 340.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3081",
-      "name": "聯亞",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 1655.0,
-      "metrics": {
-        "yesterday_change_pct": -9.88,
-        "today_change_pct": 9.97,
-        "yesterday_open": 1610.0,
-        "yesterday_close": 1505.0,
-        "yesterday_high": 1615.0,
-        "today_open": 1445.0,
-        "today_close": 1655.0,
-        "today_high": 1655.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3105",
-      "name": "穩懋",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 578.0,
-      "metrics": {
-        "yesterday_change_pct": -9.93,
-        "today_change_pct": 9.89,
-        "yesterday_open": 572.0,
-        "yesterday_close": 526.0,
-        "yesterday_high": 574.0,
-        "today_open": 540.0,
-        "today_close": 578.0,
-        "today_high": 578.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3163",
-      "name": "波若威",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 397.5,
-      "metrics": {
-        "yesterday_change_pct": -9.99,
-        "today_change_pct": 6.28,
-        "yesterday_open": 399.0,
-        "yesterday_close": 374.0,
-        "yesterday_high": 400.5,
-        "today_open": 350.0,
-        "today_close": 397.5,
-        "today_high": 409.5
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3221",
-      "name": "台嘉碩",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 41.15,
-      "metrics": {
-        "yesterday_change_pct": -6.67,
-        "today_change_pct": 9.01,
-        "yesterday_open": 39.3,
-        "yesterday_close": 37.75,
-        "yesterday_high": 39.6,
-        "today_open": 37.1,
-        "today_close": 41.15,
-        "today_high": 41.5
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3234",
-      "name": "光環",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 131.0,
-      "metrics": {
-        "yesterday_change_pct": -7.75,
-        "today_change_pct": 4.8,
-        "yesterday_open": 129.0,
-        "yesterday_close": 125.0,
-        "yesterday_high": 132.5,
-        "today_open": 123.5,
-        "today_close": 131.0,
-        "today_high": 131.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3450",
-      "name": "聯鈞",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 290.0,
-      "metrics": {
-        "yesterday_change_pct": -9.94,
-        "today_change_pct": 3.2,
-        "yesterday_open": 296.0,
-        "yesterday_close": 281.0,
-        "yesterday_high": 298.5,
-        "today_open": 268.0,
-        "today_close": 290.0,
-        "today_high": 296.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3481",
-      "name": "群創",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 34.05,
-      "metrics": {
-        "yesterday_change_pct": -7.97,
-        "today_change_pct": 3.5,
-        "yesterday_open": 34.9,
-        "yesterday_close": 32.9,
-        "yesterday_high": 34.95,
-        "today_open": 33.0,
-        "today_close": 34.05,
-        "today_high": 34.7
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3491",
-      "name": "昇達科",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 1615.0,
-      "metrics": {
-        "yesterday_change_pct": -9.26,
-        "today_change_pct": 9.86,
-        "yesterday_open": 1515.0,
-        "yesterday_close": 1470.0,
-        "yesterday_high": 1565.0,
-        "today_open": 1450.0,
-        "today_close": 1615.0,
-        "today_high": 1615.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3673",
-      "name": "TPK-KY",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 50.9,
-      "metrics": {
-        "yesterday_change_pct": -6.76,
-        "today_change_pct": 3.98,
-        "yesterday_open": 51.6,
-        "yesterday_close": 48.95,
-        "yesterday_high": 51.6,
-        "today_open": 49.0,
-        "today_close": 50.9,
-        "today_high": 51.8
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3706",
-      "name": "神達",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 60.5,
-      "metrics": {
-        "yesterday_change_pct": -4.38,
-        "today_change_pct": 6.51,
-        "yesterday_open": 59.4,
-        "yesterday_close": 56.8,
-        "yesterday_high": 61.0,
-        "today_open": 57.1,
-        "today_close": 60.5,
-        "today_high": 61.5
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4576",
-      "name": "大銀微系統",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 232.5,
-      "metrics": {
-        "yesterday_change_pct": -5.27,
-        "today_change_pct": 3.56,
-        "yesterday_open": 229.5,
-        "yesterday_close": 224.5,
-        "yesterday_high": 234.0,
-        "today_open": 221.0,
-        "today_close": 232.5,
-        "today_high": 233.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4903",
-      "name": "聯光通",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 45.4,
-      "metrics": {
-        "yesterday_change_pct": -7.81,
-        "today_change_pct": 9.93,
-        "yesterday_open": 43.9,
-        "yesterday_close": 41.3,
-        "yesterday_high": 44.15,
-        "today_open": 42.0,
-        "today_close": 45.4,
-        "today_high": 45.4
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4906",
-      "name": "正文",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 30.95,
-      "metrics": {
-        "yesterday_change_pct": -6.74,
-        "today_change_pct": 4.03,
-        "yesterday_open": 31.0,
-        "yesterday_close": 29.75,
-        "yesterday_high": 31.25,
-        "today_open": 29.65,
-        "today_close": 30.95,
-        "today_high": 31.4
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4916",
-      "name": "事欣科",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 107.5,
-      "metrics": {
-        "yesterday_change_pct": -5.94,
-        "today_change_pct": 4.37,
-        "yesterday_open": 109.5,
-        "yesterday_close": 103.0,
-        "yesterday_high": 110.5,
-        "today_open": 101.0,
-        "today_close": 107.5,
-        "today_high": 112.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4931",
-      "name": "新盛力",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 148.0,
-      "metrics": {
-        "yesterday_change_pct": -9.62,
-        "today_change_pct": 4.96,
-        "yesterday_open": 149.0,
-        "yesterday_close": 141.0,
-        "yesterday_high": 150.5,
-        "today_open": 140.0,
-        "today_close": 148.0,
-        "today_high": 150.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4938",
-      "name": "和碩",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 84.3,
-      "metrics": {
-        "yesterday_change_pct": -3.56,
-        "today_change_pct": 3.82,
-        "yesterday_open": 83.5,
-        "yesterday_close": 81.2,
-        "yesterday_high": 83.5,
-        "today_open": 81.2,
-        "today_close": 84.3,
-        "today_high": 84.8
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4977",
-      "name": "眾達-KY",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 127.5,
-      "metrics": {
-        "yesterday_change_pct": -9.89,
-        "today_change_pct": 3.66,
-        "yesterday_open": 134.5,
-        "yesterday_close": 123.0,
-        "yesterday_high": 134.5,
-        "today_open": 119.5,
-        "today_close": 127.5,
-        "today_high": 129.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6191",
-      "name": "精成科",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 73.3,
-      "metrics": {
-        "yesterday_change_pct": -6.94,
-        "today_change_pct": 7.16,
-        "yesterday_open": 72.4,
-        "yesterday_close": 68.4,
-        "yesterday_high": 72.5,
-        "today_open": 69.2,
-        "today_close": 73.3,
-        "today_high": 73.8
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6239",
-      "name": "力成",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 205.5,
-      "metrics": {
-        "yesterday_change_pct": -8.06,
-        "today_change_pct": 3.01,
-        "yesterday_open": 210.5,
-        "yesterday_close": 199.5,
-        "yesterday_high": 211.5,
-        "today_open": 201.5,
-        "today_close": 205.5,
-        "today_high": 209.5
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6257",
-      "name": "矽格",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 151.0,
-      "metrics": {
-        "yesterday_change_pct": -9.06,
-        "today_change_pct": 3.78,
-        "yesterday_open": 155.0,
-        "yesterday_close": 145.5,
-        "yesterday_high": 155.5,
-        "today_open": 143.0,
-        "today_close": 151.0,
-        "today_high": 152.5
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6278",
-      "name": "台表科",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 179.0,
-      "metrics": {
-        "yesterday_change_pct": -9.97,
-        "today_change_pct": 4.37,
-        "yesterday_open": 183.5,
-        "yesterday_close": 171.5,
-        "yesterday_high": 185.0,
-        "today_open": 167.5,
-        "today_close": 179.0,
-        "today_high": 183.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6669",
-      "name": "緯穎",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 1505.0,
-      "metrics": {
-        "yesterday_change_pct": -7.1,
-        "today_change_pct": 4.51,
-        "yesterday_open": 1520.0,
-        "yesterday_close": 1440.0,
-        "yesterday_high": 1525.0,
-        "today_open": 1435.0,
-        "today_close": 1505.0,
-        "today_high": 1525.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6770",
-      "name": "力積電",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 51.2,
-      "metrics": {
-        "yesterday_change_pct": -6.33,
-        "today_change_pct": 3.33,
-        "yesterday_open": 50.6,
-        "yesterday_close": 49.55,
-        "yesterday_high": 51.2,
-        "today_open": 48.55,
-        "today_close": 51.2,
-        "today_high": 51.2
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "8069",
-      "name": "元太",
-      "strategy": "S1",
-      "side": "buy",
-      "strategy_desc": "S1(買進：紅K+綠K反轉)：昨日紅K下跌超過3%，今日綠K上漲超過3%，且今高<=昨高*1.05",
-      "signal_date": "2026-12-08",
-      "close": 127.0,
-      "metrics": {
-        "yesterday_change_pct": -6.3,
-        "today_change_pct": 6.72,
-        "yesterday_open": 124.5,
-        "yesterday_close": 119.0,
-        "yesterday_high": 124.5,
-        "today_open": 119.0,
-        "today_close": 127.0,
-        "today_high": 130.0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2308",
-      "name": "台達電",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 1075.0,
-      "metrics": {
-        "yesterday_change_pct": -10.0,
-        "today_change_pct": -0.46,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.38,
-            "range_pct": 12.74
-          },
-          {
-            "date": "2026-11-26",
-            "ratio": 60.0,
-            "range_pct": 7.04
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 71.43,
-            "range_pct": 3.2
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2344",
-      "name": "華邦電",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 111.0,
-      "metrics": {
-        "yesterday_change_pct": -1.69,
-        "today_change_pct": -4.31,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-12-07",
-            "ratio": 84.21,
-            "range_pct": 8.92
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 61.54,
-            "range_pct": 6.07
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2356",
-      "name": "英業達",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 41.1,
-      "metrics": {
-        "yesterday_change_pct": -5.73,
-        "today_change_pct": 4.18,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 60.47,
-            "range_pct": 5.66
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 85.19,
-            "range_pct": 3.27
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2357",
-      "name": "華碩",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 768.0,
-      "metrics": {
-        "yesterday_change_pct": -6.02,
-        "today_change_pct": 2.4,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-30",
-            "ratio": 93.75,
-            "range_pct": 4.06
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 60.87,
-            "range_pct": 6.37
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2367",
-      "name": "燿華",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 39.7,
-      "metrics": {
-        "yesterday_change_pct": -6.44,
-        "today_change_pct": -0.63,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-12-03",
-            "ratio": 56.0,
-            "range_pct": 5.68
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 68.42,
-            "range_pct": 4.95
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2377",
-      "name": "微星",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 130.5,
-      "metrics": {
-        "yesterday_change_pct": -2.39,
-        "today_change_pct": 6.53,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 57.14,
-            "range_pct": 5.83
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 77.78,
-            "range_pct": 3.5
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 91.67,
-            "range_pct": 5.13
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2379",
-      "name": "瑞昱",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 724.0,
-      "metrics": {
-        "yesterday_change_pct": -0.57,
-        "today_change_pct": 4.62,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 56.82,
-            "range_pct": 6.66
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 75.0,
-            "range_pct": 5.41
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2395",
-      "name": "研華",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 654.0,
-      "metrics": {
-        "yesterday_change_pct": -1.79,
-        "today_change_pct": 8.1,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-30",
-            "ratio": 90.48,
-            "range_pct": 3.51
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 61.54,
-            "range_pct": 4.41
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2408",
-      "name": "南亞科",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 328.5,
-      "metrics": {
-        "yesterday_change_pct": -6.83,
-        "today_change_pct": -1.65,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 57.89,
-            "range_pct": 3.14
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 81.82,
-            "range_pct": 4.64
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2449",
-      "name": "京元電子",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 176.5,
-      "metrics": {
-        "yesterday_change_pct": -9.95,
-        "today_change_pct": -2.49,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 51.85,
-            "range_pct": 7.67
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 66.67,
-            "range_pct": 4.81
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2454",
-      "name": "聯發科",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 3775.0,
-      "metrics": {
-        "yesterday_change_pct": -3.25,
-        "today_change_pct": 1.34,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 58.62,
-            "range_pct": 4.03
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 55.77,
-            "range_pct": 7.26
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2882",
-      "name": "國泰金",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 95.3,
-      "metrics": {
-        "yesterday_change_pct": -2.8,
-        "today_change_pct": 1.49,
-        "lookback_days": 10,
-        "hit_count": 4,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 55.13,
-            "range_pct": 8.11
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 71.43,
-            "range_pct": 3.47
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 52.38,
-            "range_pct": 6.48
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 51.61,
-            "range_pct": 3.34
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2884",
-      "name": "玉山金",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 38.5,
-      "metrics": {
-        "yesterday_change_pct": -3.64,
-        "today_change_pct": 0.39,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 83.33,
-            "range_pct": 3.87
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 52.0,
-            "range_pct": 3.25
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 76.0,
-            "range_pct": 3.29
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2885",
-      "name": "元大金",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 61.8,
-      "metrics": {
-        "yesterday_change_pct": -3.77,
-        "today_change_pct": 0.82,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.17,
-            "range_pct": 7.78
-          },
-          {
-            "date": "2026-11-26",
-            "ratio": 65.52,
-            "range_pct": 4.71
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 55.0,
-            "range_pct": 3.11
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2887",
-      "name": "台新新光金",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 32.0,
-      "metrics": {
-        "yesterday_change_pct": -4.78,
-        "today_change_pct": 0.47,
-        "lookback_days": 10,
-        "hit_count": 4,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 55.17,
-            "range_pct": 4.28
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 52.38,
-            "range_pct": 3.11
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 51.72,
-            "range_pct": 4.37
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 61.9,
-            "range_pct": 3.35
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3037",
-      "name": "欣興",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 677.0,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -4.65,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-30",
-            "ratio": 100.0,
-            "range_pct": 3.8
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 68.42,
-            "range_pct": 5.11
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3105",
-      "name": "穩懋",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 578.0,
-      "metrics": {
-        "yesterday_change_pct": -9.93,
-        "today_change_pct": 9.89,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 100.0,
-            "range_pct": 3.73
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 51.72,
-            "range_pct": 5.71
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3189",
-      "name": "景碩",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 500.0,
-      "metrics": {
-        "yesterday_change_pct": -9.88,
-        "today_change_pct": -3.85,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 62.16,
-            "range_pct": 7.3
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 59.46,
-            "range_pct": 6.81
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3260",
-      "name": "威剛",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 272.0,
-      "metrics": {
-        "yesterday_change_pct": -2.71,
-        "today_change_pct": 1.12,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-30",
-            "ratio": 61.54,
-            "range_pct": 4.83
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 81.08,
-            "range_pct": 7.28
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3324",
-      "name": "雙鴻",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 859.0,
-      "metrics": {
-        "yesterday_change_pct": -6.09,
-        "today_change_pct": -0.58,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 72.88,
-            "range_pct": 7.3
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 57.45,
-            "range_pct": 5.7
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3443",
-      "name": "創意",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 6390.0,
-      "metrics": {
-        "yesterday_change_pct": -4.01,
-        "today_change_pct": -1.08,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 50.54,
-            "range_pct": 9.58
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 56.38,
-            "range_pct": 7.57
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3532",
-      "name": "台勝科",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 184.5,
-      "metrics": {
-        "yesterday_change_pct": -10.0,
-        "today_change_pct": 0.0,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 69.23,
-            "range_pct": 3.68
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 56.52,
-            "range_pct": 5.29
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 79.31,
-            "range_pct": 6.86
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4526",
-      "name": "東台",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 38.1,
-      "metrics": {
-        "yesterday_change_pct": -9.33,
-        "today_change_pct": 1.87,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-12-02",
-            "ratio": 95.08,
-            "range_pct": 7.7
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 55.36,
-            "range_pct": 6.79
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "5347",
-      "name": "世界",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 117.5,
-      "metrics": {
-        "yesterday_change_pct": -6.07,
-        "today_change_pct": 1.29,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 71.43,
-            "range_pct": 9.63
-          },
-          {
-            "date": "2026-11-26",
-            "ratio": 58.33,
-            "range_pct": 5.24
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 61.54,
-            "range_pct": 5.31
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6108",
-      "name": "競國",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 34.45,
-      "metrics": {
-        "yesterday_change_pct": -8.27,
-        "today_change_pct": 0.15,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 57.69,
-            "range_pct": 8.31
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 54.29,
-            "range_pct": 10.09
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6147",
-      "name": "頎邦",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 128.5,
-      "metrics": {
-        "yesterday_change_pct": -9.89,
-        "today_change_pct": 0.78,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 60.0,
-            "range_pct": 5.91
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 58.33,
-            "range_pct": 4.48
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6213",
-      "name": "聯茂",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 514.0,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -2.65,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 59.26,
-            "range_pct": 6.72
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 52.54,
-            "range_pct": 6.97
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6274",
-      "name": "台燿",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 693.0,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -7.1,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 55.36,
-            "range_pct": 7.41
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 64.29,
-            "range_pct": 7.34
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6415",
-      "name": "矽力-KY",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 312.0,
-      "metrics": {
-        "yesterday_change_pct": -7.86,
-        "today_change_pct": 0.48,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 54.05,
-            "range_pct": 6.04
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 59.38,
-            "range_pct": 5.32
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "8021",
-      "name": "尖點",
-      "strategy": "S2",
-      "side": "buy",
-      "strategy_desc": "S2(買進：2下影線)：近10日內至少2根下影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 268.5,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -1.65,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 54.93,
-            "range_pct": 15.67
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 72.22,
-            "range_pct": 3.28
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2049",
-      "name": "上銀",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 311.5,
-      "metrics": {
-        "yesterday_change_pct": -2.1,
-        "today_change_pct": 2.98,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 54.17,
-            "range_pct": 9.5
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 65.31,
-            "range_pct": 8.22
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 82.0,
-            "range_pct": 8.21
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2301",
-      "name": "光寶科",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 210.0,
-      "metrics": {
-        "yesterday_change_pct": -5.5,
-        "today_change_pct": 1.94,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 64.29,
-            "range_pct": 11.41
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 66.67,
-            "range_pct": 10.1
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2327",
-      "name": "國巨",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 358.0,
-      "metrics": {
-        "yesterday_change_pct": -6.12,
-        "today_change_pct": -0.69,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 58.06,
-            "range_pct": 10.1
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 53.85,
-            "range_pct": 8.74
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 66.67,
-            "range_pct": 6.42
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2464",
-      "name": "盟立",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 168.5,
-      "metrics": {
-        "yesterday_change_pct": -6.15,
-        "today_change_pct": 0.3,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 65.62,
-            "range_pct": 12.6
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 60.0,
-            "range_pct": 5.92
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 81.82,
-            "range_pct": 12.5
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2492",
-      "name": "華新科",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 231.0,
-      "metrics": {
-        "yesterday_change_pct": -9.96,
-        "today_change_pct": -1.7,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 66.67,
-            "range_pct": 10.99
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 60.0,
-            "range_pct": 7.81
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2606",
-      "name": "裕民",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 67.9,
-      "metrics": {
-        "yesterday_change_pct": -2.46,
-        "today_change_pct": 0.74,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 61.29,
-            "range_pct": 4.61
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 53.57,
-            "range_pct": 4.2
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2615",
-      "name": "萬海",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 102.5,
-      "metrics": {
-        "yesterday_change_pct": -3.37,
-        "today_change_pct": 1.99,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 51.28,
-            "range_pct": 3.96
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 60.0,
-            "range_pct": 5.05
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2886",
-      "name": "兆豐金",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 45.5,
-      "metrics": {
-        "yesterday_change_pct": -2.21,
-        "today_change_pct": -1.94,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 57.78,
-            "range_pct": 4.78
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 67.5,
-            "range_pct": 4.23
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 52.94,
-            "range_pct": 3.47
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2890",
-      "name": "永豐金",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 37.35,
-      "metrics": {
-        "yesterday_change_pct": -2.62,
-        "today_change_pct": -4.11,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 66.67,
-            "range_pct": 3.42
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 51.43,
-            "range_pct": 4.71
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "2892",
-      "name": "第一金",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 36.15,
-      "metrics": {
-        "yesterday_change_pct": -4.21,
-        "today_change_pct": -0.69,
-        "lookback_days": 10,
-        "hit_count": 5,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 66.67,
-            "range_pct": 5.88
-          },
-          {
-            "date": "2026-11-30",
-            "ratio": 64.86,
-            "range_pct": 5.22
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 64.86,
-            "range_pct": 4.9
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 62.86,
-            "range_pct": 4.7
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 62.5,
-            "range_pct": 4.28
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3026",
-      "name": "禾伸堂",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 394.0,
-      "metrics": {
-        "yesterday_change_pct": -9.98,
-        "today_change_pct": -6.08,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.5,
-            "range_pct": 12.23
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 55.0,
-            "range_pct": 7.84
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3035",
-      "name": "智原",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 178.0,
-      "metrics": {
-        "yesterday_change_pct": -4.29,
-        "today_change_pct": -0.28,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 54.17,
-            "range_pct": 7.48
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 76.47,
-            "range_pct": 9.24
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3105",
-      "name": "穩懋",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 578.0,
-      "metrics": {
-        "yesterday_change_pct": -9.93,
-        "today_change_pct": 9.89,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 70.25,
-            "range_pct": 14.96
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 68.42,
-            "range_pct": 6.88
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3163",
-      "name": "波若威",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 397.5,
-      "metrics": {
-        "yesterday_change_pct": -9.99,
-        "today_change_pct": 6.28,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 93.48,
-            "range_pct": 13.41
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 63.93,
-            "range_pct": 7.63
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3189",
-      "name": "景碩",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 500.0,
-      "metrics": {
-        "yesterday_change_pct": -9.88,
-        "today_change_pct": -3.85,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 62.79,
-            "range_pct": 18.57
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 68.18,
-            "range_pct": 4.22
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 50.88,
-            "range_pct": 9.84
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3221",
-      "name": "台嘉碩",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 41.15,
-      "metrics": {
-        "yesterday_change_pct": -6.67,
-        "today_change_pct": 9.01,
-        "lookback_days": 10,
-        "hit_count": 5,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 80.39,
-            "range_pct": 8.64
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 76.36,
-            "range_pct": 7.01
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 69.64,
-            "range_pct": 6.96
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 61.7,
-            "range_pct": 5.7
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 54.35,
-            "range_pct": 5.69
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3260",
-      "name": "威剛",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 272.0,
-      "metrics": {
-        "yesterday_change_pct": -2.71,
-        "today_change_pct": 1.12,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 61.9,
-            "range_pct": 4.3
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 62.5,
-            "range_pct": 5.71
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3264",
-      "name": "欣銓",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 158.0,
-      "metrics": {
-        "yesterday_change_pct": -9.77,
-        "today_change_pct": 0.64,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 58.62,
-            "range_pct": 10.36
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 61.9,
-            "range_pct": 6.09
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3443",
-      "name": "創意",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 6390.0,
-      "metrics": {
-        "yesterday_change_pct": -4.01,
-        "today_change_pct": -1.08,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 56.52,
-            "range_pct": 4.54
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 55.24,
-            "range_pct": 8.53
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3491",
-      "name": "昇達科",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 1615.0,
-      "metrics": {
-        "yesterday_change_pct": -9.26,
-        "today_change_pct": 9.86,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 71.43,
-            "range_pct": 5.6
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 52.0,
-            "range_pct": 7.53
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 4150.0,
-      "metrics": {
-        "yesterday_change_pct": -3.2,
-        "today_change_pct": 1.59,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 57.5,
-            "range_pct": 5.41
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 61.84,
-            "range_pct": 9.07
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4576",
-      "name": "大銀微系統",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 232.5,
-      "metrics": {
-        "yesterday_change_pct": -5.27,
-        "today_change_pct": 3.56,
-        "lookback_days": 10,
-        "hit_count": 4,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 53.33,
-            "range_pct": 4.35
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 53.33,
-            "range_pct": 6.94
-          },
-          {
-            "date": "2026-12-03",
-            "ratio": 60.0,
-            "range_pct": 6.76
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 56.25,
-            "range_pct": 10.6
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4903",
-      "name": "聯光通",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 45.4,
-      "metrics": {
-        "yesterday_change_pct": -7.81,
-        "today_change_pct": 9.93,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-26",
-            "ratio": 73.81,
-            "range_pct": 5.79
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 61.9,
-            "range_pct": 5.87
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 66.07,
-            "range_pct": 6.36
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4906",
-      "name": "正文",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 30.95,
-      "metrics": {
-        "yesterday_change_pct": -6.74,
-        "today_change_pct": 4.03,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 65.22,
-            "range_pct": 8.52
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 76.19,
-            "range_pct": 3.57
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4931",
-      "name": "新盛力",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 148.0,
-      "metrics": {
-        "yesterday_change_pct": -9.62,
-        "today_change_pct": 4.96,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 56.25,
-            "range_pct": 12.6
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 52.17,
-            "range_pct": 7.59
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4977",
-      "name": "眾達-KY",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 127.5,
-      "metrics": {
-        "yesterday_change_pct": -9.89,
-        "today_change_pct": 3.66,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 55.56,
-            "range_pct": 12.5
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 63.64,
-            "range_pct": 3.79
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "4979",
-      "name": "華星光",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 315.0,
-      "metrics": {
-        "yesterday_change_pct": -7.39,
-        "today_change_pct": 0.48,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 76.09,
-            "range_pct": 18.18
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 59.68,
-            "range_pct": 9.23
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "5483",
-      "name": "中美晶",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 143.0,
-      "metrics": {
-        "yesterday_change_pct": -5.72,
-        "today_change_pct": 2.14,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-27",
-            "ratio": 54.55,
-            "range_pct": 3.96
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 63.64,
-            "range_pct": 7.33
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6108",
-      "name": "競國",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 34.45,
-      "metrics": {
-        "yesterday_change_pct": -8.27,
-        "today_change_pct": 0.15,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 88.16,
-            "range_pct": 12.26
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 51.16,
-            "range_pct": 6.83
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6173",
-      "name": "信昌電",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 159.5,
-      "metrics": {
-        "yesterday_change_pct": -9.92,
-        "today_change_pct": -2.45,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.78,
-            "range_pct": 13.24
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 61.54,
-            "range_pct": 8.41
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6213",
-      "name": "聯茂",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 514.0,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -2.65,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.88,
-            "range_pct": 13.44
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 51.43,
-            "range_pct": 7.0
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6271",
-      "name": "同欣電",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 203.0,
-      "metrics": {
-        "yesterday_change_pct": -9.17,
-        "today_change_pct": 2.53,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 58.54,
-            "range_pct": 12.28
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 54.17,
-            "range_pct": 6.49
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6274",
-      "name": "台燿",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 693.0,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -7.1,
-        "lookback_days": 10,
-        "hit_count": 4,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.59,
-            "range_pct": 16.93
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 72.5,
-            "range_pct": 10.0
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 54.84,
-            "range_pct": 4.16
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 60.0,
-            "range_pct": 6.67
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6526",
-      "name": "達發",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 730.0,
-      "metrics": {
-        "yesterday_change_pct": -3.84,
-        "today_change_pct": 0.55,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-12-01",
-            "ratio": 54.55,
-            "range_pct": 3.21
-          },
-          {
-            "date": "2026-12-04",
-            "ratio": 76.56,
-            "range_pct": 8.65
-          },
-          {
-            "date": "2026-12-08",
-            "ratio": 64.29,
-            "range_pct": 9.93
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6531",
-      "name": "愛普",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 503.0,
-      "metrics": {
-        "yesterday_change_pct": -8.86,
-        "today_change_pct": -0.2,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 62.96,
-            "range_pct": 10.59
-          },
-          {
-            "date": "2026-11-26",
-            "ratio": 61.36,
-            "range_pct": 8.49
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6672",
-      "name": "騰輝",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 398.5,
-      "metrics": {
-        "yesterday_change_pct": -9.92,
-        "today_change_pct": -4.55,
-        "lookback_days": 10,
-        "hit_count": 3,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 60.0,
-            "range_pct": 14.73
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 67.44,
-            "range_pct": 5.08
-          },
-          {
-            "date": "2026-12-07",
-            "ratio": 56.41,
-            "range_pct": 4.67
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "8021",
-      "name": "尖點",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 268.5,
-      "metrics": {
-        "yesterday_change_pct": -9.9,
-        "today_change_pct": -1.65,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 52.46,
-            "range_pct": 12.47
-          },
-          {
-            "date": "2026-11-27",
-            "ratio": 51.72,
-            "range_pct": 5.78
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "8039",
-      "name": "台虹",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 150.0,
-      "metrics": {
-        "yesterday_change_pct": -9.73,
-        "today_change_pct": 1.01,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-25",
-            "ratio": 58.82,
-            "range_pct": 12.5
-          },
-          {
-            "date": "2026-12-01",
-            "ratio": 53.85,
-            "range_pct": 7.98
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "8069",
-      "name": "元太",
-      "strategy": "S2",
-      "side": "short",
-      "strategy_desc": "S2(賣空：2上影線)：近10日內至少2根上影線佔比超過50%，且該根K振幅(最高-最低)/最低>=3%",
-      "signal_date": "2026-12-08",
-      "close": 127.0,
-      "metrics": {
-        "yesterday_change_pct": -6.3,
-        "today_change_pct": 6.72,
-        "lookback_days": 10,
-        "hit_count": 2,
-        "hits": [
-          {
-            "date": "2026-11-30",
-            "ratio": 75.0,
-            "range_pct": 4.72
-          },
-          {
-            "date": "2026-12-02",
-            "ratio": 56.25,
-            "range_pct": 6.61
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "time": "02:34:19",
-      "timezone": "Asia/Taipei",
-      "symbol": "6166",
-      "name": "凌華",
-      "strategy": "S3",
-      "side": "buy",
-      "strategy_desc": "S3(買進：爆量+向上反轉)：近3日最低點為近5日最低點，今日量大於前5日均量2倍，且上漲超過3%",
-      "signal_date": "2026-12-08",
-      "close": 102.5,
-      "metrics": {
-        "yesterday_change_pct": -4.68,
-        "today_change_pct": 9.51,
-        "volume": 2485017,
-        "prev5_avg_volume": 1112531,
-        "volume_ratio": 2.23,
-        "low3": 90.1,
-        "low5": 90.1
       }
     }
   ]
